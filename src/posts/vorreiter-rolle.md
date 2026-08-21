@@ -5,6 +5,6 @@ author: Eugen Pissarskoi
 date: 2026-08-10
 ---
 
-[Der Blog-Beitrag ist auf meiner Webseite veröffentlicht](https://eugenpissarskoi.de/Unterseiten/2026-Klimavorreiter/vorreiter-versuch-v2.html)
+[Der Blog-Beitrag ist auf meiner Webseite veröffentlicht](https://eugenpissarskoi.de/Unterseiten/2026-Klimavorreiter/vorreiter-kontroverse.html)
 
 Und [hier](https://open.spotify.com/episode/2uepKONX6zxi8So8CyE9tr?si=2hzfSyXSQeGMKbZ1ao544Q&nd=1&dlsi=7f525fbd250041d5) ist das ursprüngliche Gesrpäch "Klima und Wirtschaft" auf dem Podcast [Hochspannung -- powered by Volt](https://open.spotify.com/show/6b0AFJN249hJy4YAdbvTTx).
