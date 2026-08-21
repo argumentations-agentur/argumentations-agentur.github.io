@@ -9,12 +9,12 @@ import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 
 // Markdown-Plugins (CommonJS über createRequire)
-//const markdownItFootnote = require("markdown-it-footnote");
-//const markdownItContainer = require("markdown-it-container");
-//const markdownItTaskLists = require("markdown-it-task-lists");
-//const markdownItEmoji = require("markdown-it-emoji");
+const markdownItFootnote = require("markdown-it-footnote");
+const markdownItContainer = require("markdown-it-container");
+const markdownItTaskLists = require("markdown-it-task-lists");
+const markdownItEmoji = require("markdown-it-emoji").full;
 
-// Argdown-Plugin
+// Argdown-Plugin 
 const argdownConfig = { logLevel: "verbose" };
 const markdownItArgdown = await createArgdownPlugin(argdownConfig);
 
@@ -26,16 +26,30 @@ const mdiInstance = markdownIt
     linkify: true,
     typographer: true
     })
-.use(markdownItArgdown);
-  //.use(markdownItFootnote)       // Plugin direkt verwenden
-  //.use(markdownItTaskLists)      // Plugin direkt verwenden
-  //.use(markdownItEmoji)          // Plugin direkt verwenden
-  //.use(markdownItContainer, "info", {
-   // render: (tokens, idx) => `<div class="callout info">${tokens[idx].content}</div>`
-  //})
-  //.use(markdownItContainer, "warning", {
-    //render: (tokens, idx) => `<div class="callout warning">${tokens[idx].content}</div>`
-  //});
+.use(markdownItArgdown)
+.use(markdownItFootnote)       // Plugin direkt verwenden
+.use(markdownItTaskLists)     // Plugin direkt verwenden
+.use(markdownItEmoji)          // Plugin direkt verwenden
+.use(markdownItContainer, "info", {
+  render: function (tokens, idx) {
+    if (tokens[idx].nesting === 1) {
+      return '<div class="callout info">\n';
+    } else {
+      return '</div>\n';
+    }
+  }
+})
+.use(markdownItContainer, "warning", {
+  render: function (tokens, idx) {
+    if (tokens[idx].nesting === 1) {
+      // opening tag
+      return '<div class="callout warning">\n';
+    } else {
+      // closing tag
+      return '</div>\n';
+    }
+  }
+});
 
 // Umweltvariablen für Eleventy 3.x
 const isPages = process.env.ELEVENTY_ENV === 'pages';

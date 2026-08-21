@@ -1,6 +1,6 @@
 ---
 title: Streitgespräch zur Impfpflicht
-description: Im SPIEGEL-Streitgespräch (SPIEGEL 45/2021) diskutieren der Chef des Weltärztebundes Frank Ulrich Montgomery und Mitglied des Ethikrats Frauke Rostalski kontrovers darüber, ob eine Impfung gegen das Sars-Cov2-Virus gesetzlich verpflichtet werden sollte. Montgomery fordert eine Impf­pflicht, Rostalski unterstützt diese Forderung nicht und bringt Einwände gegen Montgomerys Gründe vor. Welche Argumente tauschen sie dabei aus? – das habe ich rekonstruiert.
+description: Im SPIEGEL-Streitgespräch SPIEGEL-Streitgespräch (SPIEGEL 45/2021) diskutieren der Chef des Weltärztebundes Frank Ulrich Montgomery und Mitglied des Ethikrats Frauke Rostalski kontrovers darüber, ob eine Impfung gegen das Sars-Cov2-Virus gesetzlich verpflichtet werden sollte. Montgomery fordert eine Impf­pflicht, Rostalski unterstützt diese Forderung nicht und bringt Einwände gegen Montgomerys Gründe vor. Welche Argumente tauschen sie dabei aus? – das habe ich rekonstruiert.
 author: Eugen Pissarskoi
 date: 2022-10-31
 ---

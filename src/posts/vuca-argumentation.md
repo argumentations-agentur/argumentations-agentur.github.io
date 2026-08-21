@@ -1,9 +1,8 @@
 --- 
 title: Argumentanalyse als Tool für Entscheidungen und Kommunikation im VUCA-Umfeld
-description: hier Teaser einfügen
-author: XYZ
+description: Argumentanalyse kann strategische Entscheidungsfindung von Unternehmen und ihre Kommunikation dieser Entscheidungen sowohl internen als auch externen Stakeholdern gegenüber verbessern, indem sie die Transparenz der Begründungen und somit die Nachvollziehbarkeit der Entscheidungen erhöht. Dies ist insbesondere beim Entschieden unter hohen Unsicherheiten, Uneinigkeit über die Ziele, hoher Volatilität der Märkte, politischer Rahmenbedingungen und externer Umweltfaktoren ein zentrales Anliegen, da damit die Glaubwürdigkeit unternehmerischen Handelns steigt. Der Blogbeitrag skizziert, wie genau die Argumentanalyse dies erreicht.
+author: Eugen Pissarskoi
 date: 2026-05-20
-published: false
 ---
 <style>
   .abstand-bottom {
@@ -23,11 +22,11 @@ published: false
 
 </p>
 
-Viele Organisationen stehen heute vor der Herausforderung, Entscheidungen in einem Umfeld zu treffen, das häufig als [VUCA](https://de.wikipedia.org/wiki/VUCA) oder [BANI](https://de.wikipedia.org/wiki/BANI) beschrieben wird – also als **volatil**, **unsicher**, **komplex** und **mehrdeutig**.
-Diese Diagnose ist keine bloße Modeerscheinung. Sie verweist auf reale strukturelle Veränderungen, die strategisches Handeln zunehmend erschweren:
+Viele Organisationen stehen heute vor der Herausforderung, Entscheidungen in einem Umfeld zu treffen, das  **volatil**, **unsicher**, **komplex** und **mehrdeutig** ist und häufig als [VUCA](https://de.wikipedia.org/wiki/VUCA) oder [BANI](https://de.wikipedia.org/wiki/BANI) bezeichnet wird.
+Diese Diagnose verweist auf strukturelle Veränderungen, die strategisches Handeln zunehmend erschweren:
 
 * Globale Umweltveränderungen wie **Klimawandel** oder **Biodiversitätsverlust** erzeugen langfristige Risiken, deren Wirkmechanismen und Auswirkungen nur teilweise verstanden sind.
-* Die **internationale Ordnung** befindet sich im Wandel („Zeitenwende“), mit schwer kalkulierbaren geopolitischen Dynamiken.
+* Die **internationale politische Ordnung** befindet sich im Wandel, mit schwer kalkulierbaren geopolitischen Dynamiken.
 * Hinzu kommt ein **disruptiver technologischer Fortschritt**, insbesondere im Bereich künstlicher Intelligenz.
 * Gleichzeitig bestehen **gesellschaftspolitische Meinungsverschiedenheiten** darüber, wie all diesen Veränderungen und den aus ihnen resultierenden Chancen und Risiken begegnet werden sollte.
 
@@ -46,13 +45,19 @@ Das stellt etablierte Entscheidungs- und Kommunikationsverfahren infrage.
 
 Etablierte Theorien strategischer Entscheidungsfindung basieren auf einer Annahme: Handlungsoptionen sind bekannt, ihre Konsequenzen lassen sich probabilistisch abschätzen, und Ziele sind eindeutig hierarchisiert.
 
-Im VUCA-Kontext trifft keine dieser Voraussetzungen zu, sodass die meisten Entscheidungstheorien keine Anwendung finden. Dies wiederum hat eine direkte Konsequenz für strategische Kommunikation. Klassische Ideale wie Klarheit,Eindeutigkeit, Konsistenz verlieren ihre Orientierungsfunktion, wenn die zugrunde liegenden Entscheidungen selbst diffus, umstritten oder vorläufig sind.
+Im VUCA-Kontext trifft keine dieser Voraussetzungen zu, sodass die meisten Entscheidungstheorien keine Anwendung finden. Dies wiederum hat eine direkte Konsequenz für strategische Kommunikation. Klassische Ideale wie Klarheit, Eindeutigkeit, Konsistenz verlieren ihre Orientierungsfunktion, wenn die zugrunde liegenden Entscheidungen selbst diffus, umstritten oder vorläufig sind.
 
-Die Forschung reagiert darauf mit neuen Konzepten: [Paradox Perspectives](https://link.springer.com/article/10.1007/s10551-017-3587-2); [Oszillierende Entscheidungsstrategien](https://link.springer.com/book/10.1007/978-3-319-16889-0); [Strategische Ambiguität in der Kommunikation](https://www.emerald.com/ccij/article-abstract/27/2/284/68852/Between-strategic-clarity-and-strategic-ambiguity). Diese Ansätze teilen eine Einsicht: Organisationen müssen lernen, mit Widersprüchen zu arbeiten, statt sie aufzulösen.
+Die Forschung reagiert darauf mit neuen Konzepten: 
 
-Doch genau hier bleibt eine Lücke:
+* [Paradox Perspectives](https://link.springer.com/article/10.1007/s10551-017-3587-2); 
+* [Oszillierende Entscheidungsstrategien](https://link.springer.com/book/10.1007/978-3-319-16889-0); 
+* [Strategische Ambiguität in der Kommunikation](https://www.emerald.com/ccij/article-abstract/27/2/284/68852/Between-strategic-clarity-and-strategic-ambiguity). 
 
-> **Wie lassen sich solche widersprüchlichen Entscheidungsgrundlagen systematisch erfassen und strukturieren?**
+Diese Ansätze teilen eine Einsicht: Organisationen müssen lernen, mit Widersprüchen zu arbeiten, statt sie aufzulösen. Doch genau hier bleibt eine Lücke:
+
+::: info
+**Wie genau können reflektierte Entscheidungen angesichts von Widersprüchen getroffen werden?**
+:::
 
 <p class="abstand-top">
 
@@ -60,56 +65,51 @@ Doch genau hier bleibt eine Lücke:
 </p>
 Wir schlagen hier ein ergänzendes Werkzeug vor:
 
-> Argumentanalyse als systematisches Instrument zur Strukturierung von Entscheidungsprozessen im VUCA-Umfeld.
+> Argumentanalyse als Instrument zur Strukturierung von Entscheidungsprozessen im VUCA-Umfeld.
 
-### Die Ausgangsannahme
 Entscheidungen im VUCA-Kontext scheitern nicht daran, dass es zu wenig Informationen gibt, sondern daran, dass unterschiedliche Beteiligte:
 
 * verschiedene Einschätzungen zur Verlässlichkeit von Zukunftsvorhersagen haben; 
 * unterschiedliche Ziele priorisieren:
-* die Entscheidungssituation unterschiedlich interpretieren
+* die Entscheidungssituation unterschiedlich interpretieren.
 
-Diese Differenzen bleiben oft implizit – und genau deshalb eskalieren Konflikte oder werden Entscheidungen blockiert. Argumentanalyse macht diese Unterschiede explizit.
+Diese Differenzen bleiben oft implizit – und genau deshalb eskalieren Konflikte oder Entscheidungen werden blockiert. Argumentanalyse macht diese Unterschiede explizit. Die Entscheidungen in ambiguen, komplexen und unsicheren Umfeld werden dadurch nachvollziehbar und kontrollierbar. 
 
 ### Drei Arten von Konflikten im VUCA-Kontext
 Entscheidungsfindung und im VUCA-Umfeld muss zwischen folgenden Konflikten vermitteln und dies glaubwürdig kommunizieren:
 
-1. **Epistemische Konflikte**: Was ist wahrscheinlich bzw auf welche Vorhersagen sollen wir uns verlassen?
+**1. Epistemische Konflikte: Was ist wahrscheinlich bzw auf welche Vorhersagen sollen wir uns verlassen?**
 
-    In unsicheren und komplexen Kontexten lassen sich die Konsequenzen von Entscheidungen nicht präzise vorhersagen. In der Praxis zeigt sich das so:  
-    * Expert\*innen liefern widersprüchliche Prognosen; 
-    * Zukunftsszenarien unterscheiden sich stark;
-    * Wahrscheinlichkeiten bleiben umstritten. 
-    <p class="abstand-top-l">
-    Beispiele:
-    </p>
+In unsicheren und komplexen Kontexten lassen sich die Konsequenzen von Entscheidungen nicht präzise vorhersagen. In der Praxis -- wenn es um Fragen geht wie "Welche Auswirkungen hat eine bestimmte Nachhaltigkeitsstrategie auf Marktanteile?" oder "Wie wahrscheinlich sind regulatorische Eingriffe?" -- zeigt sich das so: 
 
-    * Welche Auswirkungen hat eine bestimmte Nachhaltigkeitsstrategie auf Marktanteile?
-    * Wie wahrscheinlich sind regulatorische Eingriffe?
+  * Expert\*innen liefern widersprüchliche Prognosen; 
+  * Zukunftsszenarien unterscheiden sich stark;
+  * Wahrscheinlichkeiten bleiben umstritten. 
 
-   <p class="abstand-top-l">
-   Das Problem ist nicht Unwissen im engeren Sinne, sondern Uneinigkeit darüber, welche Zukunftsszenarien wie wahrscheinlich sind.
-   </p>
+<p class="abstand-top-l">
+Das Problem ist nicht Unwissen im engeren Sinne, sondern Uneinigkeit darüber, welche Zukunftsszenarien wie wahrscheinlich sind.
+</p>
 
-2. **Zielkonflikte**: Was ist wichtig?
+**2. Zielkonflikte: Was ist wichtig?**
 
-    Unternehmen verfolgen keine monolithischen Ziele. Sie agieren auf unterschiedlichen gesellschaftlichen Arenen, deren Stakeholder unterschiedliche Ziele unterschiedlich stark gewichten. Unternehmen (wie auch alle anderen gesellschaftlichen Akteure) müssen ihre eigenen Ziele mit denen der Stakeholder aus den für sie relevanten gesellschaftlichen Arenen in Einklang bringen. Hierbei entstehen Meinungsverschiedenheiten:
-    * Sind wir als Unternehmen risikofreudig oder sicherheits-orientiert? Oder anders formuliert:
-    * In welchen Bereichen sind wir risikofreudig und in welchen sicherheits-orientiert? Oder anders formuliert:
-    * Bei welchen Grundwerten sind wir bereit, hohe Risiken in Kauf zu nehmen (bei kurzfristigen Profiten? Arbeitsplätzen? Reputation?...), und bei welchen Grundwerten handeln wir erhaltungs-orientiert?
+Unternehmen verfolgen keine monolithischen Ziele. Sie agieren auf unterschiedlichen gesellschaftlichen Arenen, deren Stakeholder unterschiedliche Ziele unterschiedlich stark gewichten. Unternehmen (wie auch alle anderen gesellschaftlichen Akteure) müssen ihre eigenen Ziele mit denen der Stakeholder aus den für sie relevanten gesellschaftlichen Arenen in Einklang bringen. Hierbei entstehen Meinungsverschiedenheiten:
+
+  * Sind wir als Unternehmen risikofreudig oder sicherheits-orientiert?
+  * In welchen Bereichen sind wir risikofreudig und in welchen sicherheits-orientiert?
+  * Bei welchen Grundwerten sind wir bereit, hohe Risiken in Kauf zu nehmen (bei kurzfristigen Profiten? Arbeitsplätzen? Reputation?), und bei welchen Grundwerten handeln wir erhaltungs-orientiert?
    
-   Wenn die Meinungsverschiedenheiten über die Gewichtung von Zielen auf Unsicherheiten in der Abschätzung von Konsequenzen eigener Handlungsoptionen treffen -- was im VUCA-Umfeld der Fall ist -- potentieren sich die Entscheidungsherausforderungen.
+Wenn die Meinungsverschiedenheiten über die Gewichtung von Zielen auf Unsicherheiten in der Abschätzung von Konsequenzen eigener Handlungsoptionen treffen -- was im VUCA-Umfeld der Fall ist -- potentieren sich die Entscheidungsherausforderungen.
     
-3. **Interpretationskonflikte**: Wovon sprechen wir eigentlich?
+**3. Interpretationskonflikte: Wovon sprechen wir eigentlich?**
 
-    Viele zentrale Begriffe im strategischen Diskurs sind bewusst oder unbewusst mehrdeutig:„Resilienz“, „Nachhaltigkeit“, „Innovation“. Diese Begriffe wirken verbindend – sind aber in der Praxis hochgradig interpretierbar.
+Viele zentrale Begriffe im strategischen Diskurs sind bewusst oder unbewusst mehrdeutig, beispielsweise: „Resilienz“, „Nachhaltigkeit“, „Innovation“. Diese Begriffe wirken verbindend – sind aber in der Praxis hochgradig interpretierbar.
 
-   Zudem bestehen Unterschiede im Verständnis von:
+Zudem bestehen Unterschiede im Verständnis von:
 
-	* kausalen Zusammenhängen (z. B. Wirkung von Lieferketten; Einfluss meines Unternehmens auf den Biodiversitätsverlust)
-	* Systemgrenzen (was wird überhaupt berücksichtigt?)
+ * kausalen Zusammenhängen (z. B. Wirkung von Lieferketten; Einfluss meines Unternehmens auf den Biodiversitätsverlust)
+ * Systemgrenzen (was wird überhaupt berücksichtigt?)
 
-    Im Ergebnis diskutieren unterschiedliche Akteure scheinbar dasselbe, meinen aber Unterschiedliches.
+Im Ergebnis diskutieren unterschiedliche Akteure scheinbar dasselbe, meinen aber Unterschiedliches.
 
 
 ### Warum rationale Einigung oft scheitert
@@ -134,9 +134,10 @@ Argumentanalyse setzt genau hier an. Gegeben den Kontext der Unsicherheit, Kompl
 
 * Welche Handlungsoptionen stehen zur Verfügung? 
 * Welche Argumente lassen sich für und gegen sie? 
-* Wo unterscheiden sich die Argumente?
+* Welche kontroversen Prämissen gehen in diese Argumente ein?
 
 Hierzu **zerlegen wir Entscheidungsbegründungen** in Argumente, in denen transparent werden:
+
 * Überzeugungen über die Verlässlichkeit von Zukunftsszenarien;
 * Einschätzungen der Relevanz von Werthaltungen und implizite Entscheidungsprinzipien
 
@@ -161,6 +162,12 @@ Die zentrale Leistung ist somit: Transparenz über Differenzen herstellen – st
 <div class="flex justify-center">
 <img src="{{ '/img/vuca/Problemstruktur.png' | url }}" class="mx-auto max-w-[400px]">
 </div>
+
+<!--
+<div class="flex justify-center">
+<img src="{{ env.baseUrl }}img/vuca/Problemstruktur.png" class="mx-auto max-w-[400px]">
+</div>
+-->
 
 <!--
 <img class="w-28 mx-auto my-6 rounded-full" src="{{ '/img/eugen.jpeg' | url }}">
@@ -456,51 +463,51 @@ dot:
 </p>
 Sobald die bestehenden Kontroversen sichtbar sind, können sie gezielt bearbeitet werden.
 
-1. **Umgang mit Zielkonflikten**
+**1. Umgang mit Zielkonflikten**
   
-   Hierfür stehen folgende Optionen zur Verfügung:
+Hierfür stehen folgende Optionen zur Verfügung:
 
-    * Hierarchisierung (ein Ziel ist vorrangig)
-    * Abwägung (Trade-offs explizit machen)
-    * Prozesslogik (wechselnde Prioritäten über Zeit)
+  * Hierarchisierung (ein Ziel ist vorrangig)
+  * Abwägung (Trade-offs explizit machen)
+  * Prozesslogik (wechselnde Prioritäten über Zeit)
 
-    Outcome: Die zugrunde liegenden Bewertungen werden begründet nachvollziehbar.
+Outcome: Die zugrunde liegenden Bewertungen werden begründet nachvollziehbar.
 
-2. **Umgang mit epistemischen Konflikten**
+**2. Umgang mit epistemischen Konflikten**
     
-    Optionen:
+Optionen:
 
-    * Einholung zusätzlicher Expertise
-    * Entscheidung unter Ungewissheit: Rückgriff auf Prinzipien für Entscheidungen unter Ungewissheit (Vorsorgeprinzip oder Chancenergreifungsprinzip)
+  * Einholung zusätzlicher Expertise
+  * Entscheidung unter Ungewissheit: Rückgriff auf Prinzipien für Entscheidungen unter Ungewissheit (Vorsorgeprinzip oder Chancenergreifungsprinzip)
 
-    Entscheidend ist: Unsicherheit wird nicht eliminiert, sondern reflektiert integriert.
+Entscheidend ist: Unsicherheit wird nicht eliminiert, sondern reflektiert integriert.
 
-3. **Umgang mit Mehrdeutigkeit**
+**3. Umgang mit Mehrdeutigkeit**
     
-    Optionen:
+Optionen:
 
-    * explizite Begriffsklärung
-    * Festlegung gemeinsamer Arbeitsdefinitionen
-    * Anerkennung paralleler Interpretationen
+  * explizite Begriffsklärung
+  * Festlegung gemeinsamer Arbeitsdefinitionen
+  * Anerkennung paralleler Interpretationen
 
-   Outcome: Grundbedingung einer gelingenden Kommunikation.
+Outcome: Grundbedingung einer gelingenden Kommunikation.
 
 <p class="abstand-bottom">
 
 ## Mehrwert für die strategische Kommunikation
 </p>
-Ein zentraler Vorteil der Argumentanalyse liegt in der Kommunikation.
-Klarheit trotz Unsicherheit
-Das klassische Ideal der Klarheit muss nicht aufgegeben werden – es muss neu verstanden werden:
+Ein zentraler Vorteil der Argumentanalyse liegt in der Ermöglichung verlässlicher und nachvollziehbarer Kommunikation über die getroffenen Entscheidungen und damit in der Schaffung von Vertrauen. 
 
-Klarheit bedeutet im VUCA-Kontext nicht Sicherheit, sondern Transparenz über Entscheidungsgrundlagen.
+::: info
 
-Organisationen können klar kommunizieren:
+### Klarheit trotz Unsicherheit
+Das klassische Ideal der Klarheit muss nicht aufgegeben werden – es muss neu verstanden werden: Klarheit bedeutet im VUCA-Kontext nicht Sicherheit, sondern Transparenz über Entscheidungsgrundlagen.   Organisationen können klar kommunizieren:
 
 * welche Ziele aus welchen Gründen priorisiert wurden;
-* welche Unsicherheiten bestehen;
-* welche Risiken eingangen sind und aus welchen Gründen diese Risiken bewusst in Kauf genommen wurden
+* welche Risiken eingangen sind und aus welchen Gründen diese Risiken bewusst in Kauf genommen wurden.
+:::
 
+::: info
 ### Aufbau von Vertrauen
 Stakeholder erwarten nicht unbedingt perfekte Vorhersagen. Aber sie erwarten:
 
@@ -509,16 +516,17 @@ Stakeholder erwarten nicht unbedingt perfekte Vorhersagen. Aber sie erwarten:
 * Konsistenz in den Begründungen
 
 Argumentanalyse ermöglicht genau das: Sie macht Entscheidungen erklärbar, ohne sie künstlich zu vereinfachen.
+:::
 
-
-### Vermeidung von Schein-Klarheit
+::: info 
+### Vermeidung von Suggestion
 Viele Organisationen versuchen, Unsicherheit kommunikativ zu „glätten“, d.h. zu suggerieren, sie könnten gut genug abschätzen, welche Konsequenzen eintreten werden. Die Gefahr: Vertrauensverlust, wenn sich doch andere Konsequenzen realisieren. 
 
 Argumentanalyse bietet eine Alternative:
 
 * keine suggestive Klarheit
 * sondern strukturierte Offenheit angesichts bestehender Unsicherheiten.
-
+:::
 <p class="abstand-bottom">
 
 ## Fazit: Vom Buzzword zur Praxis
