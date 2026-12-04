@@ -31,9 +31,11 @@ see https://v2.tailwindcss.com/docs/adding-base-styles
       @apply text-lg; 
       @apply font-bold;
     }
+    /*
     h1 {
       @apply mb-20; 
-    }
+    } no more needed, heading behaviour is defined in page.njk*/
+     
     /* Line height (see: https://tailwindcss.com/docs/line-height) */ 
     p {
       @apply leading-relaxed;

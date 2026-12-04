@@ -25,6 +25,8 @@
     "@argdown/markdown-it-plugin": "^2.0.0",
     "html-minifier-terser": "^7.2.0",
     "markdown-it": "^14.3.0",
+    "markdown-it-attrs": "^5.0.1",
+    "markdown-it-bracketed-spans": "^1.0.3",
     "markdown-it-container": "^4.0.0",
     "markdown-it-emoji": "^3.0.0",
     "markdown-it-footnote": "^4.0.0",

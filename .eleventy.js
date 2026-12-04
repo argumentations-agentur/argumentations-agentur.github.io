@@ -13,12 +13,58 @@ const markdownItFootnote = require("markdown-it-footnote");
 const markdownItContainer = require("markdown-it-container");
 const markdownItTaskLists = require("markdown-it-task-lists");
 const markdownItEmoji = require("markdown-it-emoji").full;
+const markdownItBracketedSpans = require("markdown-it-bracketed-spans");
+const markdownItAttrs = require("markdown-it-attrs");
+
 
 // Argdown-Plugin 
 const argdownConfig = { logLevel: "verbose" };
 const markdownItArgdown = await createArgdownPlugin(argdownConfig);
 
+// Parses Pandoc-style attributes: {.a .b #id key="value"}
+function parseFenceAttrs(str) {
+  const classes = [];
+  const attrs = [];
+  let id = null;
+  const re = /\.([\w-]+)|#([\w:-]+)|([\w-]+)="([^"]*)"/g;
+  let m;
+  while ((m = re.exec(str)) !== null) {
+    if (m[1]) classes.push(m[1]);
+    else if (m[2]) id = m[2];
+    else attrs.push([m[3], m[4]]);
+  }
+  return { classes, id, attrs };
+}
+
+const fencedDiv = {
+  validate: (params) => /^\{.*\}$/.test(params.trim()),
+  render: (tokens, idx) => {
+    const token = tokens[idx];
+    if (token.nesting !== 1) return '</div>\n';
+    const esc = markdownIt().utils.escapeHtml;
+
+    // markdown-it-attrs puts the {...} content into token.attrs;
+    // fall back to parsing token.info in case it was left there
+    const pairs = (token.attrs || []).map(([k, v]) => [k, v]);
+    const parsed = parseFenceAttrs(token.info || '');
+    if (parsed.classes.length) pairs.push(['class', parsed.classes.join(' ')]);
+    if (parsed.id) pairs.push(['id', parsed.id]);
+    pairs.push(...parsed.attrs);
+
+    let html = '<div';
+    let style = '';
+    for (const [k, v] of pairs) {
+      if (k === 'width') style += `width:${esc(v)};`;
+      else html += ` ${esc(k)}="${esc(v)}"`;
+    }
+    if (style) html += ` style="${style}"`;
+    return html + '>\n';
+  }
+};
+
 // Markdown-It-Instanz mit allen Plugins
+const calloutTypes = ["info", "info2", "infotr", "infocent", "warning"];
+
 const mdiInstance = markdownIt
   ({
     html: true,
@@ -30,26 +76,18 @@ const mdiInstance = markdownIt
 .use(markdownItFootnote)       // Plugin direkt verwenden
 .use(markdownItTaskLists)     // Plugin direkt verwenden
 .use(markdownItEmoji)          // Plugin direkt verwenden
-.use(markdownItContainer, "info", {
-  render: function (tokens, idx) {
-    if (tokens[idx].nesting === 1) {
-      return '<div class="callout info">\n';
-    } else {
-      return '</div>\n';
-    }
-  }
-})
-.use(markdownItContainer, "warning", {
-  render: function (tokens, idx) {
-    if (tokens[idx].nesting === 1) {
-      // opening tag
-      return '<div class="callout warning">\n';
-    } else {
-      // closing tag
-      return '</div>\n';
-    }
-  }
-});
+.use(markdownItBracketedSpans)   // new, before attrs
+.use(markdownItAttrs)
+.use(markdownItContainer, "fenced-div", fencedDiv)   // im Zuge der Olympia-Blogbeitrag-Anpassung eingefügt
+
+for (const type of calloutTypes) {
+  mdiInstance.use(markdownItContainer, type, {
+    render: (tokens, idx) =>
+      tokens[idx].nesting === 1
+        ? `<div class="callout ${type}">\n`
+        : '</div>\n'
+  });
+}
 
 // Umweltvariablen für Eleventy 3.x
 const isPages = process.env.ELEVENTY_ENV === 'pages';

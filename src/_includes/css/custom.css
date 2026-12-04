@@ -4,7 +4,6 @@
   scroll-behavior: smooth;
 }
 
-
 /* Base font size: Base font dependent on screen size */
 /* see https://github.com/tailwindlabs/tailwindcss/discussions/1611*/
 html {
@@ -162,6 +161,18 @@ html {
   color: #003249;
 }
 
+.callout.info2 {
+  background-color: #fff;
+  border-color: #007EA7;
+  color: #003249;
+}
+
+.callout.infotr {
+  background-color: transparent;
+  border-color: #007EA7;
+  color: #003249;
+}
+
 .callout.infocent {
   background-color: #e0f2fe;
   border-color: #007EA7;
@@ -175,3 +186,111 @@ html {
   color: #92400e;
   text-align: center;
 }
+
+/* Margin notes */
+.column-margin {
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid #9AD1D4;   /* main_light_1 */
+  background-color: #f1f7f8;
+  font-size: 0.9rem;
+}
+.column-margin p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+@media (min-width: 1280px) {
+  .column-margin {
+    float: right;
+    clear: right;
+    width: 16rem;
+    margin: 0 -18rem 1rem 0;   /* pulls the box into the right margin */
+    padding: 0;
+    border: none;
+    background: none;
+  }
+}
+
+/* Columns-Rules*/
+.columns.centered > .column {
+  text-align: center;
+}
+
+/* Quarto/Bootstrap-style buttons in the project colors */
+.btn {
+  display: inline-block;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid;
+  border-radius: 0.375rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  transition: color .15s, background-color .15s, border-color .15s;
+}
+.btn-outline-primary {
+  color: #007EA7;                   /* main_heavy_1 */
+  border-color: #007EA7;
+}
+.btn-outline-primary:hover {
+  color: #fff;
+  background-color: #007EA7;
+}
+.btn-outline-secondary {
+  color: #003249;                   /* main_heavy_2 */
+  border-color: #003249;
+}
+.btn-outline-secondary:hover {
+  color: #fff;
+  background-color: #003249;
+}
+
+/* Text colors used by the Quarto spans */
+.text-success   { color: #198754; }
+.text-danger    { color: #dc3545; }
+.text-primary   { color: #007EA7; }  /* main_heavy_1 */
+.text-secondary { color: #003249; }  /* main_heavy_2 */
+
+/* Generic Quarto-style columns */
+.columns {
+  display: flex;
+  align-items: flex-start;
+}
+.columns > .column {
+  min-width: 0;
+}
+
+/* Text + margin buttons */
+.margin-row {
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+.margin-row > .main  { flex: 1 1 0; }
+.margin-row > .aside { flex: 0 0 14rem; font-size: 0.9rem; }
+.margin-row > .aside p {
+  margin: 0 0 0.75rem;
+}
+.margin-row > .aside p:last-child {
+  margin-bottom: 0;
+}
+
+/* Wide screens: let the row extend into the right margin,
+   so the text keeps the normal page-column width */
+@media (min-width: 1280px) {
+  .margin-row { margin-right: -15.5rem; }   /* 14rem + 1.5rem gap */
+}
+
+/* Narrow screens: stack, aside becomes a boxed note below the text */
+@media (max-width: 1279px) {
+  .columns { flex-direction: column; }
+  .columns > .column { width: 100% !important; }
+  .margin-row > .aside {
+    flex-basis: auto;
+    padding: 0.5rem 0.75rem;
+    border-left: 3px solid #9AD1D4;
+    background-color: #f1f7f8;
+  }
+}
+
