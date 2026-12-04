@@ -11,7 +11,7 @@ templateEngineOverride: md
 # Schritt 1: Sortierung der vorgebrachten Gesichtspunkte in Pro- und Contra-Gründe
 :::
 ::: {.column .aside}
-[**Reflexionsanleitung in Slides**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa-aa.html){.btn .btn-outline-primary role="button"}
+[**Reflexionsanleitung in Slides**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
@@ -28,7 +28,7 @@ Um zu reflektieren, ob die Bewerbung der Stadt München unterstützenswert ist, 
 Nicht alle von ihnen sind allerdings genuine Gründe: Einige der vorgebrachten Gesichtspunkte stellen sich beispielsweise als unterstützende Gründe für die beitragenden Gründe heraus, andere als Einwände gegen die Behauptungen der Gegenseite, einige auch als rhetorische Mittel (d.h. Behauptungen, denen keine argumentative Rolle zukommt).
 :::
 ::: {.column .aside}
-[**Öffentlich vorgebrachte Pro- und Contra-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa-aa.html#/%C3%B6ffentliche-debatte){.btn .btn-outline-primary role="button"}
+[**Öffentlich vorgebrachte Pro- und Contra-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#/%C3%B6ffentliche-debatte){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
