@@ -11,7 +11,7 @@ templateEngineOverride: md
 # Schritt 1: Sortierung der vorgebrachten Gesichtspunkte in Pro- und Contra-Gründe
 :::
 ::: {.column .aside}
-[**Reflexionsanleitung in Slides**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html){.btn .btn-outline-primary role="button"}
+[**Reflexionsanleitung in Slides**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa-aa.html){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
@@ -28,7 +28,7 @@ Um zu reflektieren, ob die Bewerbung der Stadt München unterstützenswert ist, 
 Nicht alle von ihnen sind allerdings genuine Gründe: Einige der vorgebrachten Gesichtspunkte stellen sich beispielsweise als unterstützende Gründe für die beitragenden Gründe heraus, andere als Einwände gegen die Behauptungen der Gegenseite, einige auch als rhetorische Mittel (d.h. Behauptungen, denen keine argumentative Rolle zukommt).
 :::
 ::: {.column .aside}
-[**Öffentlich vorgebrachte Pro- und Contra-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#/%C3%B6ffentliche-debatte){.btn .btn-outline-primary role="button"}
+[**Öffentlich vorgebrachte Pro- und Contra-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa-aa.html#/%C3%B6ffentliche-debatte){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
@@ -57,11 +57,11 @@ Nachfolgend stellen wir die Sortier-Arbeit im Detail vor:
 ::::
 :::: {.column .aside}
 
-[**Sortierung der Pro-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details.html#sortierung-der-pro-gesichtspunkte-zu-pro-gr%C3%BCnden){.btn .btn-outline-primary role="button"}
+[**Sortierung der Pro-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details-aa.html#sortierung-der-pro-gesichtspunkte-zu-pro-gr%C3%BCnden){.btn .btn-outline-primary role="button"}
 
 
 
-[**Sortierung der Contra-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details.html#sortierung-der-contra-gesichtspunkte-zu-contra-gr%C3%BCnden){.btn .btn-outline-primary role="button"}
+[**Sortierung der Contra-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details-aa.html#sortierung-der-contra-gesichtspunkte-zu-contra-gr%C3%BCnden){.btn .btn-outline-primary role="button"}
 
 ::::
 :::::
@@ -86,9 +86,9 @@ Unsere Beurteilung der empirischen Plausibilität der vorgebrachten Gründe find
 ::::
 :::: {.column .aside}
 
-[**Faktencheck der Pro-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details.html#faktencheck-der-pro-gesichtspunkte){.btn .btn-outline-primary role="button"}
+[**Faktencheck der Pro-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details-aa.html#faktencheck-der-pro-gesichtspunkte){.btn .btn-outline-primary role="button"}
 
-[**Faktencheck der Contra-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details.html#faktencheck-contra-gesichtspunkte){.btn .btn-outline-primary role="button"}
+[**Faktencheck der Contra-Gesichtspunkte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details-aa.html#faktencheck-contra-gesichtspunkte){.btn .btn-outline-primary role="button"}
 
 ::::
 :::::
@@ -105,10 +105,10 @@ Doch unabhängig davon bleiben genuine Gründe, die dafür sprechen, dass sich d
 :::
 
 ::: {.column .aside}
-[**Gründe für eine Bewerbung**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#/tats%C3%A4chliche-gr%C3%BCnde-f%C3%BCr-die-spiele){.btn .btn-outline-primary role="button"}
+[**Gründe für eine Bewerbung**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#/tats%C3%A4chliche-gr%C3%BCnde-f%C3%BCr-die-spiele){.btn .btn-outline-primary role="button"}
 
 
-[**Gründe gegen eine Bewerbung**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#/tats%C3%A4chliche-gr%C3%BCnde-gegen-die-spiele){.btn .btn-outline-primary role="button"}
+[**Gründe gegen eine Bewerbung**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#/tats%C3%A4chliche-gr%C3%BCnde-gegen-die-spiele){.btn .btn-outline-primary role="button"}
 :::
 :::: 
 
@@ -143,7 +143,7 @@ Doch unabhängig davon bleiben genuine Gründe, die dafür sprechen, dass sich d
 Angesichts dieser Gründe für und gegen eine Bewerbung ergibt sich eine **kontroverse Dialektik** und das **argumentative Rätsel**:
 :::
 ::: {.column .aside}
-[**Kontroverse Dialektik**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#dialektik-angesichts-von-pro--und-kontra-gr%C3%BCnden){.btn .btn-outline-primary role="button"}
+[**Kontroverse Dialektik**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#dialektik-angesichts-von-pro--und-kontra-gr%C3%BCnden){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
@@ -152,7 +152,7 @@ Angesichts dieser Gründe für und gegen eine Bewerbung ergibt sich eine **kontr
 * Wie sehen Argumente aus, die im Lichte dieser beitragenden Pro- und Contra-Gründe die Entscheidung für und gegen die Olympia-Bewerbung Münchens rechtfertigen? 
 :::
 ::: {.column .aside}
-[**Das argumentative Rätsel**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#das-argumentations-puzzle){.btn .btn-outline-primary role="button"}
+[**Das argumentative Rätsel**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#das-argumentations-puzzle){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
@@ -185,9 +185,9 @@ Angesichts dieser Gründe für und gegen eine Bewerbung ergibt sich eine **kontr
 :::
 ::: {.column .aside}
 
-[**Pro-Argumente**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#pro-argumente){.btn .btn-outline-primary role="button"}
+[**Pro-Argumente**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente){.btn .btn-outline-primary role="button"}
 
-[**Contra-Argumente**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#contra-argumente){.btn .btn-outline-primary role="button"}
+[**Contra-Argumente**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente){.btn .btn-outline-primary role="button"}
 :::
 ::::
 :::::
@@ -200,21 +200,21 @@ Angesichts dieser Gründe für und gegen eine Bewerbung ergibt sich eine **kontr
 
 :::: {.columns}
 ::: {.column width="32%"}
-[Detailrekonstruktion A1: Pro-Abwägung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.html#rekonstruktion-von-a1-abw%C3%A4gung-f%C3%BCr-die-ausrichtung){.btn .btn-outline-secondary role="button"}
+[Detailrekonstruktion A1: Pro-Abwägung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos-aa.html#rekonstruktion-von-a1-abw%C3%A4gung-f%C3%BCr-die-ausrichtung){.btn .btn-outline-secondary role="button"}
 :::
 
 ::: {.column width="2%"}
 :::
 
 ::: {.column width="32%"}
-[Detailrekonstruktion A2: Argument der Chancen-Ergreifung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.html#rekonstruktion-von-a2-argument-der-chancen-ergreifung){.btn .btn-outline-secondary role="button"}
+[Detailrekonstruktion A2: Argument der Chancen-Ergreifung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos-aa.html#rekonstruktion-von-a2-argument-der-chancen-ergreifung){.btn .btn-outline-secondary role="button"}
 :::
 
 ::: {.column width="2%"}
 :::
 
 ::: {.column width="32%"}
-[Detailrekonstruktion A3: Zurückweisung der Nachteile](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.html#rekonstruktion-von-a3-zur%C3%BCckweisung-der-nachteile){.btn .btn-outline-secondary role="button"}
+[Detailrekonstruktion A3: Zurückweisung der Nachteile](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos-aa.html#rekonstruktion-von-a3-zur%C3%BCckweisung-der-nachteile){.btn .btn-outline-secondary role="button"}
 :::
 ::::
 
@@ -223,21 +223,21 @@ Angesichts dieser Gründe für und gegen eine Bewerbung ergibt sich eine **kontr
 :::: {.columns}
 
 ::: {.column width="32%"}
-[Detailrekonstruktion A4: Contra-Abwägung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.html#a4-abw%C3%A4gungsargument-gegen-die-ausrichtung-der-olympischen-spiele){.btn .btn-outline-secondary role="button"}
+[Detailrekonstruktion A4: Contra-Abwägung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos-aa.html#a4-abw%C3%A4gungsargument-gegen-die-ausrichtung-der-olympischen-spiele){.btn .btn-outline-secondary role="button"}
 :::
 
 ::: {.column width="2%"}
 :::
 
 ::: {.column width="32%"}
-[Detailrekonstruktion A5: Bessere Alternativen zu Olympia](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.html#a5-argument-der-besseren-alternativen){.btn .btn-outline-secondary role="button"}
+[Detailrekonstruktion A5: Bessere Alternativen zu Olympia](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos-aa.html#a5-argument-der-besseren-alternativen){.btn .btn-outline-secondary role="button"}
 :::
 
 ::: {.column width="2%"}
 :::
 
 ::: {.column width="32%"}
-[Detailrekonstruktion A6: Vermeidung unkalkulierbarer Risiken](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.html#a6-argument-der-vermeidung-unkalkulierbarer-risiken){.btn .btn-outline-secondary role="button"}
+[Detailrekonstruktion A6: Vermeidung unkalkulierbarer Risiken](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos-aa.html#a6-argument-der-vermeidung-unkalkulierbarer-risiken){.btn .btn-outline-secondary role="button"}
 :::
 ::::
 :::::
@@ -251,7 +251,7 @@ Angesichts dieser Gründe für und gegen eine Bewerbung ergibt sich eine **kontr
 Eine Rekonstruktion der identifizierten [Pro- und Kontra-Argumente](#schritt-2:-rekonstruierte-argumente) verdeutlicht, dass einige der vorgebrachten Argumente nicht entscheidbar sind: sie basieren auf Behauptungen, bei denen wir nicht wissen -- und aller Voraussicht nach in der nächsten Zukunft nicht wissen werden, ob sie wahr oder falsch sind. 
 :::
 ::: {.column .aside}
-[**Unentscheidbare Argumente**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#unentscheidbare-argumente){.btn .btn-outline-primary role="button"}
+[**Unentscheidbare Argumente**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#unentscheidbare-argumente){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
@@ -263,7 +263,7 @@ Eine Rekonstruktion der identifizierten [Pro- und Kontra-Argumente](#schritt-2:-
 Zwischen den beiden Abwägungsargumenten für (A1) und gegen (A4) die Ausrichtung der Spiele besteht Uneinigkeit darüber, wie hoch der [**erwartete Nutzen**]{.text-success} und die [**erwarteten Kosten bzw. Schäden**]{.text-danger} aus der Ausrichtung der Spiele sein werden. 
 :::
 ::: {.column .aside}
-[Unentscheidbarkeit A1 und A4](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#abw%C3%A4gungs-argumente-a1-und-a4-sind-unentscheidbar){.btn .btn-outline-primary role="button"}
+[Unentscheidbarkeit A1 und A4](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#abw%C3%A4gungs-argumente-a1-und-a4-sind-unentscheidbar){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
@@ -275,7 +275,7 @@ Zwischen den beiden Abwägungsargumenten für (A1) und gegen (A4) die Ausrichtun
 **Problem der Auflösung**: die mir [bekannte Schätzung](https://mcube-cluster.de/wp-content/uploads/2025/10/251009_MCube_Olympia_07.pdf) ist nicht präzise genug. Sie gibt keine Wahrscheinlichkeitswerte an, die erforderlich sind, um Erwartungswerte zu bestimmen. Ich vermute, dass es nicht möglich ist, hinreichend präzise Schätzungen des Erwartungswertes zu erhalten.
 :::
 ::: {.column .aside}
-[Hintergrund: Karte der Dialektik Abwägungsargumente](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.html#abw%C3%A4gungsargumente-a1-und-a4){.btn .btn-outline-secondary role="button"}
+[Hintergrund: Karte der Dialektik Abwägungsargumente](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten-aa.html#abw%C3%A4gungsargumente-a1-und-a4){.btn .btn-outline-secondary role="button"}
 :::
 ::::
 :::::
@@ -288,7 +288,7 @@ Zwischen den beiden Abwägungsargumenten für (A1) und gegen (A4) die Ausrichtun
 Vertreter\*innen von A3 legen sich auf die Behauptung fest, dass alle (!) befürchteten Nachteile aus der Ausrichtung Olympischer Spiele nicht bzw. nicht im bedeutenden Ausmaß auftreten werden. 
 :::
 ::: {.column .aside}
-[Unbegründbare Prämissen in A3](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#a3-zur%C3%BCckweisung-der-nachteile-ist-unbegr%C3%BCndbar){.btn .btn-outline-primary role="button"}
+[Unbegründbare Prämissen in A3](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#a3-zur%C3%BCckweisung-der-nachteile-ist-unbegr%C3%BCndbar){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
@@ -304,7 +304,7 @@ Bringt man dieses Argument vor, legt man sich auf Behauptungen fest, deren Wahrh
 * Keine Risiken aus der Kooperation mit dem IOC: Es ist nicht zu erwarten, dass das IOC auf eine untragbare Weise das Ausrichtungskonzept der Stadt München beeinflusst.
 :::
 ::: {.column .aside}
-[Hintergrund: Karte der Dialektik von A3](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.html#zur%C3%BCckweisung-der-nachteile-a3){.btn .btn-outline-secondary role="button"}
+[Hintergrund: Karte der Dialektik von A3](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten-aa.html#zur%C3%BCckweisung-der-nachteile-a3){.btn .btn-outline-secondary role="button"}
 :::
 ::::
 :::::
@@ -322,7 +322,7 @@ Allerdings: Vorbringen von Argumenten, die auf unbegründeten Prämissen basiere
 Aus der [Argumentrekonstruktion](#hintergrund:-rekonstruktion-von-argumenten) ergeben sich aber auch Hinweise, wie die Kontroverse konstruktiv weitergeführt werden kann.
 :::
 ::: {.column .aside}
-[**Konstruktive Fortführung der Debatte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#m%C3%B6glichkeit-einer-konstruktiven-fortf%C3%BChrung-der-kontroverse){.btn .btn-outline-primary role="button"}
+[**Konstruktive Fortführung der Debatte**](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#m%C3%B6glichkeit-einer-konstruktiven-fortf%C3%BChrung-der-kontroverse){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
@@ -330,26 +330,26 @@ Aus der [Argumentrekonstruktion](#hintergrund:-rekonstruktion-von-argumenten) er
 
 :::: {.columns .margin-row}
 ::: {.column .main}
-Das Pro-Argument [A2: Argument der Chancen-Ergreifung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) und das Kontra-Argument [A6: Vermeidung unkalkulierbarer Risiken](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) enthalten einander widersprechende Prämissen:
+Das Pro-Argument [A2: Argument der Chancen-Ergreifung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.qmd#pro-argumente) und das Kontra-Argument [A6: Vermeidung unkalkulierbarer Risiken](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.qmd#contra-argumente) enthalten einander widersprechende Prämissen:
 :::
 ::: {.column .aside}
-[Verteilung der Risiken](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#/kontroverse-verluste){.btn .btn-outline-primary role="button"}
+[Verteilung der Risiken](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#/kontroverse-verluste){.btn .btn-outline-primary role="button"}
 :::
 ::::
 
 :::::: {.columns .centered}
 ::::: {.column width="47%"}
-[Mögliche Verluste aus der Durchführung Olympischer Spiele sind fair tragbar]{.text-success}^[Prämisse 6 in [A2: Argument der Chancen-Ergreifung](./olympia-bewerbung-argumentrekos.qmd#a2:-argument-der-chancen-ergreifung)]
+[Mögliche Verluste aus der Durchführung Olympischer Spiele sind fair tragbar]{.text-success}^[Prämisse 6 in [A2: Argument der Chancen-Ergreifung](./olympia-bewerbung-argumentrekos-aa.qmd#a2:-argument-der-chancen-ergreifung)]
 :::::
 ::::: {.column width="6%"}
 :::::
 ::::: {.column width="47%"}
 :::: {.columns .margin-row}
 ::: {.column .main}
-[Maximale Verluste aus der Durchführung Olympischer Spiele sind nicht fair tragbar]{.text-danger}^[Prämisse 6 in [A6: Vermeidung unkalkulierbarer Risiken](./olympia-bewerbung-argumentrekos.qmd#a6:-das-vorsorgeprinzip)]
+[Maximale Verluste aus der Durchführung Olympischer Spiele sind nicht fair tragbar]{.text-danger}^[Prämisse 6 in [A6: Vermeidung unkalkulierbarer Risiken](./olympia-bewerbung-argumentrekos-aa.qmd#a6:-das-vorsorgeprinzip)]
 :::
 ::: {.column .aside}
-[Hintergrund: Dialektik als Graphik](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.html#weiterdiskutieren-%C3%BCber-die-verteilung-der-risiken){.btn .btn-outline-secondary target="_blank"}
+[Hintergrund: Dialektik als Graphik](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten-aa.html#weiterdiskutieren-%C3%BCber-die-verteilung-der-risiken){.btn .btn-outline-secondary target="_blank"}
 :::
 ::::
 :::::
@@ -368,10 +368,10 @@ Diese Kontroverse richtet sich auf die Frage, wie mögliche Nachteile aus der Au
 
 :::: {.columns .margin-row}
 ::: {.column .main}
-Argumente der Befürworter\*innen der Olympischen Spiele, insbesondere das [A2: Argument der Chancenergreifung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.qmd#pro-argumente), enthalten die Prämisse "Keine besseren Alternativen zu Olympia". Die Gegner\*innen behaupten hingegen im Argument [A5: Bessere Alternativen zu Olympia](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) die Gegenthese.
+Argumente der Befürworter\*innen der Olympischen Spiele, insbesondere das [A2: Argument der Chancenergreifung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.qmd#pro-argumente), enthalten die Prämisse "Keine besseren Alternativen zu Olympia". Die Gegner\*innen behaupten hingegen im Argument [A5: Bessere Alternativen zu Olympia](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.qmd#contra-argumente) die Gegenthese.
 :::
 ::: {.column .aside}
-[Verfügbarkeit von Alternativen](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.html#2.-kontroverse:-alternativen){.btn .btn-outline-primary target="_blank"}
+[Verfügbarkeit von Alternativen](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#2.-kontroverse:-alternativen){.btn .btn-outline-primary target="_blank"}
 :::
 ::::
 
@@ -380,7 +380,7 @@ Argumente der Befürworter\*innen der Olympischen Spiele, insbesondere das [A2: 
 
 [Keine Alternativen zu Olympia:]{.text-success}
 
-[Es gibt keine alternativen Wege, die Vorteile zu realisieren, die die Ausrichtung der Olympischen Spiele der Stadt München bringen würde.^[Prämisse 7 in [A2: Argument der Chancen-Ergreifung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.qmd#a2:-argument-der-chancen-ergreifung)]]{.text-success} 
+[Es gibt keine alternativen Wege, die Vorteile zu realisieren, die die Ausrichtung der Olympischen Spiele der Stadt München bringen würde.^[Prämisse 7 in [A2: Argument der Chancen-Ergreifung](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos-aa.qmd#a2:-argument-der-chancen-ergreifung)]]{.text-success} 
 
 
 :::
@@ -390,7 +390,7 @@ Argumente der Befürworter\*innen der Olympischen Spiele, insbesondere das [A2: 
 
 [Bessere Alternative:]{.text-danger}
 
-[Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als mittels Olympia-Ausrichtung.^[Prämisse 4 in [A5: Bessere Alternativen zu Olympia](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.qmd#a5:-bessere-alternative-zu-olympia)]]{.text-danger}
+[Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als mittels Olympia-Ausrichtung.^[Prämisse 4 in [A5: Bessere Alternativen zu Olympia](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos-aa.qmd#a5:-bessere-alternative-zu-olympia)]]{.text-danger}
 :::
 ::::
 
@@ -403,7 +403,7 @@ Die Gegner\*innen stimmen zu, dass die Umsetzung der Infrastrukturvorhaben ohne 
 Somit sind die folgenden Behauptungen kontrovers:
 :::
 ::: {.column .aside}
-[Hintergrund: Dialektik als Graphik](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.html#weiterdiskutieren-%C3%BCber-alternativen-zu-olympia){.btn .btn-outline-secondary target="_blank"}
+[Hintergrund: Dialektik als Graphik](https://eugenpissarskoi.de/Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten-aa.html#weiterdiskutieren-%C3%BCber-alternativen-zu-olympia){.btn .btn-outline-secondary target="_blank"}
 :::
 ::::
 
